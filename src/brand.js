@@ -8,7 +8,6 @@ export const brand = {
     { days: 'Saturday', time: '10:00 - 16:00' },
     { days: 'Sunday', time: 'Closed' },
   ],
-  address: 'Updating soon',
 }
 
 export const DEMO_NOTE = 'Demo only: this form validates in your browser and does not send your details anywhere.'

@@ -28,7 +28,7 @@ export default function NotFound() {
           {/* 4 [app icon] 4 */}
           <p className="flex items-center justify-center gap-2 font-display font-extrabold leading-none text-deep md:gap-4" aria-hidden="true">
             <span className="text-[clamp(6rem,22vw,15rem)]">4</span>
-            <span className="relative flex h-[clamp(5rem,18vw,12rem)] w-[clamp(5rem,18vw,12rem)] items-center justify-center rounded-[28%] bg-plum">
+            <span className="relative flex h-[clamp(5rem,18vw,12rem)] w-[clamp(5rem,18vw,12rem)] items-center justify-center rounded-[28%] border-4 border-plum bg-white">
               <LogoMark size={96} variant="light" className="h-3/5 w-3/5" />
               <Star className="absolute -right-3 -top-3 h-[22%] w-[22%] animate-spin-slow text-lemon" />
             </span>

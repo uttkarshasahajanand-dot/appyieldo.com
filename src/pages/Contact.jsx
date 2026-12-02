@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Clock, Facebook, Twitter, Linkedin, Send } from 'lucide-react'
+import { Phone, Mail, Clock, Facebook, Twitter, Linkedin, Send } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import PageHero from '../components/PageHero'
 import DemoSuccess from '../components/DemoSuccess'
@@ -12,7 +12,7 @@ import { O } from '../content/original'
 import { contactFaqs } from '../content/extra'
 import { DEMO_NOTE } from '../brand'
 
-const icons = { Phone, Email: Mail, Address: MapPin, 'Business Hours': Clock }
+const icons = { Phone, Email: Mail, 'Business Hours': Clock }
 
 export default function Contact() {
   const c = O.contact
@@ -89,13 +89,7 @@ export default function Contact() {
         </div>
 
         <div className="mt-8 grid gap-8 lg:grid-cols-12">
-          <AnimatedSection className="lg:col-span-7">
-            <div className="h-full overflow-hidden rounded-[2rem] border-2 border-line bg-white shadow-soft">
-              <h2 className="p-6 pb-4 font-display text-2xl font-extrabold text-deep">{c.findUs.title}</h2>
-              <iframe title={c.findUs.mapTitle} src={c.findUs.map} loading="lazy" className="h-72 w-full border-0" />
-            </div>
-          </AnimatedSection>
-          <div className="space-y-6 lg:col-span-5">
+          <div className="grid gap-6 md:grid-cols-3 lg:col-span-12">
             <AnimatedSection>
               <div className="rounded-[2rem] border-2 border-line bg-white p-6 shadow-soft">
                 <h2 className="font-display text-xl font-extrabold text-deep">{c.followUs}</h2>

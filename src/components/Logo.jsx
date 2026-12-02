@@ -1,30 +1,44 @@
-/** AppYieldo mark: an app-window arch holding a rising leaf and a lemon notification dot. */
-export function LogoMark({ size = 40, className = '', variant = 'color' }) {
-  const light = variant === 'light'
+// Brand logo: the designer-provided SVG artwork (/image/appyieldo-logo.svg and /image/appyieldo-mark.svg).
+// Both files are tightly cropped copies of public/image/2.AppYieldo.svg; the artwork and colours are untouched.
+const LOGO_RATIO = 5273 / 1152
+const MARK_RATIO = 1047 / 1047
+
+/** The symbol only (square). size = height in px. */
+export function LogoMark({ size = 40, className = '' }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 48 48" className={className} aria-hidden="true" focusable="false">
-      <path d="M4 44V23C4 12 12.5 3.5 24 3.5S44 12 44 23v21z" fill={light ? '#E6DEFF' : '#6554C0'} />
-      <path d="M13 37.5C13 25 21 16 35 14c0 14-8 22.5-22 23.5z" fill="#B9A7FF" />
-      <path d="M13.5 37C18 31.5 23 26.5 29.5 21" fill="none" stroke="#6554C0" strokeWidth="2.2" strokeLinecap="round" />
-      <circle cx="16.5" cy="14.5" r="3.4" fill="#E6DEFF" />
-    </svg>
+    <img
+      src="/image/appyieldo-mark.svg"
+      alt=""
+      aria-hidden="true"
+      width={Math.round(size * MARK_RATIO)}
+      height={size}
+      className={`block max-w-none ${className}`}
+      decoding="async"
+    />
   )
 }
 
-/** variant: 'color' for light backgrounds, 'light' for dark backgrounds. size = mark height in px. */
+/**
+ * variant 'color': for light backgrounds, the logo is shown as designed.
+ * variant 'light': for dark / plum backgrounds. The logo has black and purple lettering, so it sits on a
+ * small white plate instead of being recoloured.
+ * size = reference height in px (the logo is drawn size * 1.05 tall; width follows the aspect ratio).
+ */
 export default function Logo({ variant = 'color', size = 40, className = '' }) {
-  const light = variant === 'light'
-  return (
-    <span className={`inline-flex items-center gap-2.5 ${className}`} role="img" aria-label="AppYieldo">
-      <LogoMark size={size} variant={variant} />
-      <span
-        className={`font-display leading-none tracking-tight ${light ? 'text-cream' : 'text-deep'}`}
-        style={{ fontSize: Math.round(size * 0.58), letterSpacing: '-0.03em' }}
-        aria-hidden="true"
-      >
-        <span className="font-extrabold">App</span>
-        <span className="font-medium">Yieldo</span>
-      </span>
-    </span>
+  const height = Math.round(size * 1.05)
+  const img = (
+    <img
+      src="/image/appyieldo-logo.svg"
+      alt="AppYieldo"
+      width={Math.round(height * LOGO_RATIO)}
+      height={height}
+      className="block w-auto max-w-none transition-all"
+      style={{ height }}
+      decoding="async"
+    />
   )
+  if (variant === 'light') {
+    return <span className={`inline-flex items-center rounded-2xl bg-white px-3 py-2 ${className}`}>{img}</span>
+  }
+  return <span className={`inline-flex items-center ${className}`}>{img}</span>
 }

@@ -309,7 +309,7 @@ export default function Header() {
             <Star className="pointer-events-none absolute right-8 top-[46%] h-14 w-14 animate-spin-slow text-lemon/90" />
             <div className="relative mx-auto flex min-h-full max-w-xl flex-col px-6 pb-10 pt-5">
               <div className="flex items-center justify-between">
-                <Link to="/" aria-label="AppYieldo home" onClick={() => setMenuOpen(false)}><Logo variant="light" size={38} /></Link>
+                <Link to="/" aria-label="AppYieldo home" onClick={() => setMenuOpen(false)}><Logo variant="light" size={30} /></Link>
                 <button type="button" onClick={() => setMenuOpen(false)} className="inline-flex items-center gap-2 rounded-full border-2 border-ivory/70 px-4 py-2 font-display text-sm font-bold text-ivory" aria-label="Close menu">
                   Close <X className="h-5 w-5" aria-hidden="true" />
                 </button>

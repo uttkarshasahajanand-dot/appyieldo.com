@@ -9,7 +9,6 @@ export default function PrivacyPolicy() {
   usePageTitle('Privacy Policy')
   const contact = O.contact.info
   const email = contact.find((i) => i.title === 'Email').details[0]
-  const address = contact.find((i) => i.title === 'Address').details.join(', ')
   return (
     <>
       <PageHero eyebrow="" deco="a" title="Privacy Policy">
@@ -37,7 +36,6 @@ export default function PrivacyPolicy() {
               <div className="mt-4 rounded-2xl bg-white p-4 text-body">
                 <p><strong className="text-deep">Email:</strong> <a href={`mailto:${email}`} className="underline underline-offset-4 hover:text-plum">{email}</a></p>
                 <p><strong className="text-deep">Phone:</strong> {O.privacy.phone}</p>
-                <p><strong className="text-deep">Address:</strong> {address}</p>
               </div>
             </section>
           </AnimatedSection>

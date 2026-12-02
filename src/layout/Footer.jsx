@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Mail, MapPin, Clock, ArrowUp, ArrowUpRight, Facebook, Twitter, Linkedin } from 'lucide-react'
+import { Mail, Clock, ArrowUp, ArrowUpRight, Facebook, Twitter, Linkedin } from 'lucide-react'
 import Logo from '../components/Logo'
 import { Star, Squiggle } from '../components/Ui'
 import { O } from '../content/original'
@@ -37,7 +37,7 @@ export default function Footer() {
           {/* link columns */}
           <div className="mt-14 grid gap-10 border-t border-cream/25 pt-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
             <div className="sm:col-span-2 lg:col-span-1">
-              <Link to="/" aria-label="AppYieldo home" className="inline-block"><Logo variant="light" size={44} /></Link>
+              <Link to="/" aria-label="AppYieldo home" className="inline-block"><Logo variant="light" size={34} /></Link>
               <p className="mt-4 max-w-[34ch] text-ivory/90">{f.blurb}</p>
               <div className="mt-5 flex gap-3">
                 {[['Facebook', Facebook], ['Twitter', Twitter], ['LinkedIn', Linkedin]].map(([n, Ic]) => (
@@ -61,10 +61,6 @@ export default function Footer() {
                 <li className="flex items-start gap-3">
                   <Mail className="mt-1 h-5 w-5 shrink-0 text-rose" aria-hidden="true" />
                   <a href={`mailto:${f.email}`} className="break-all text-ivory/90 underline-offset-4 hover:text-lemon hover:underline">{f.email}</a>
-                </li>
-                <li className="flex items-start gap-3">
-                  <MapPin className="mt-1 h-5 w-5 shrink-0 text-rose" aria-hidden="true" />
-                  <p className="text-ivory/90">{f.address}</p>
                 </li>
                 <li className="flex items-start gap-3">
                   <Clock className="mt-1 h-5 w-5 shrink-0 text-rose" aria-hidden="true" />
