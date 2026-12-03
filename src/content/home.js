@@ -128,9 +128,9 @@ export const stagesIntro = {
 }
 
 export const stageImages = [
-  'https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop',
+  '/images/appyieldo/growth-01.jpg',
+  '/images/appyieldo/analytics-01.jpg',
+  '/images/appyieldo/digital-01.jpg',
 ]
 
 export const aboutPage = {

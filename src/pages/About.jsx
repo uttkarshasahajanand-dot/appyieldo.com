@@ -35,13 +35,13 @@ export default function About() {
             <div className="relative mx-auto max-w-xl">
               <div className="absolute -bottom-5 -right-5 h-3/4 w-3/4 rounded-t-full bg-rose" aria-hidden="true" />
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+                src="/images/appyieldo/about-01.jpg"
                 alt="Our Digital Marketing Team"
                 loading="lazy"
                 width="600"
                 height="400"
                 className="relative aspect-[3/2] w-full rounded-[2rem] object-cover"
-                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&h=400&fit=crop' }}
+                onError={(e) => { e.currentTarget.src = '/images/appyieldo/playbook-06.jpg' }}
               />
               <div className="absolute right-2 -top-4 flex sm:-right-3 items-center gap-2 rounded-2xl border-2 border-plum bg-white p-3 shadow-pop">
                 <TrendingUp className="h-6 w-6 text-plum" aria-hidden="true" />

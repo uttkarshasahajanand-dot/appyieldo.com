@@ -3,7 +3,7 @@ import { Search, Share2, Coins, Megaphone } from 'lucide-react'
 export const services = [
   {
     slug: 'search-arbitrage',
-    image: 'https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop',
+    image: '/images/appyieldo/search-03.jpg',
     cardText: 'Buy search traffic carefully and send it to pages that earn from the visit.',
     highlights: ['Keyword research','Landing and content pages','Cost-to-revenue tracking','Daily budget pacing'],
     path: '/service/search-arbitrage',
@@ -50,7 +50,7 @@ export const services = [
   },
   {
     slug: 'social-media-marketing',
-    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
+    image: '/images/appyieldo/socialcard-02.jpg',
     cardText: 'Install campaigns and organic content with creative that is tested, not guessed.',
     highlights: ['Install campaigns','Creative testing','Organic content calendar','Mobile measurement'],
     path: '/service/social-media-marketing',
@@ -97,7 +97,7 @@ export const services = [
   },
   {
     slug: 'monetisation',
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop',
+    image: '/images/appyieldo/finance-03.jpg',
     cardText: 'Ads, subscriptions and partner offers that fit your app and respect your users.',
     highlights: ['Ad placement planning','Subscription paywalls','Partner and affiliate offers','Revenue reporting'],
     path: '/service/monetisation',
@@ -144,7 +144,7 @@ export const services = [
   },
   {
     slug: 'digitalmarketing',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop',
+    image: '/images/appyieldo/digital-01.jpg',
     cardText: 'Store listings, websites, email and push that bring people in and back again.',
     highlights: ['App store listing review','Website and search content','Email and push journeys','Analytics set-up'],
     path: '/service/digitalmarketing',

@@ -11,8 +11,8 @@ import NotFound from './NotFound'
 
 // Intro images exactly as used in the Admontra source (search arbitrage and monetisation only).
 const introImage = {
-  'search-arbitrage': { src: 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=1200&auto=format&fit=crop', alt: 'Search arbitrage analytics' },
-  monetisation: { src: 'https://images.unsplash.com/photo-1558522195-e1201b090344?q=80&w=1200&auto=format&fit=crop', alt: 'Monetisation dashboard', fallback: 'https://images.unsplash.com/photo-1558522195-e1201b090344?q=80&w=1200&auto=format&fit=crop' },
+  'search-arbitrage': { src: '/images/appyieldo/detailSearch-01.jpg', alt: 'Search arbitrage analytics' },
+  monetisation: { src: '/images/appyieldo/detailMonet-01.jpg', alt: 'Monetisation dashboard', fallback: '/images/appyieldo/detailMonet-01.jpg' },
 }
 
 export default function ServiceDetail() {

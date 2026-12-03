@@ -27,7 +27,7 @@ export default function Offer() {
           <AnimatedSection delay={0.1} direction="left">
             <div className="relative mx-auto max-w-xl">
               <div className="absolute -bottom-5 -right-5 h-3/4 w-3/4 rounded-t-full bg-rose" aria-hidden="true" />
-              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=700&fit=crop" alt="Growth Plan" loading="lazy" width="1200" height="700" className="relative w-full rounded-[2rem] object-cover" />
+              <img src="/images/appyieldo/offer-01.jpg" alt="Growth Plan" loading="lazy" width="1200" height="700" className="relative w-full rounded-[2rem] object-cover" />
             </div>
           </AnimatedSection>
         </div>

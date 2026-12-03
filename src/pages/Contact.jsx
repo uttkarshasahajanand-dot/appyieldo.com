@@ -1,6 +1,7 @@
 import { Phone, Mail, Clock, Facebook, Twitter, Linkedin, Send } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import PageHero from '../components/PageHero'
+import ContactMap from '../components/ContactMap'
 import DemoSuccess from '../components/DemoSuccess'
 import Accordion from '../components/Accordion'
 import { Star, Squiggle, SectionTitle } from '../components/Ui'
@@ -57,6 +58,10 @@ export default function Contact() {
                   )
                 })}
               </ul>
+              <div className="relative mt-9">
+                <h2 className="font-display text-lg font-bold text-lemon">Find Us</h2>
+                <ContactMap className="mt-3 rounded-2xl border-2 border-lemon/40" />
+              </div>
               <Squiggle className="relative mt-10 w-28 text-rose" strokeWidth={4} />
             </div>
           </AnimatedSection>
